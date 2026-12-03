@@ -111,3 +111,6 @@
 .g-build .fb-n{font-size:31px}.g-build .fb-f{font-size:24px}
 .g-build .fg-l{gap:24px}
 .tr-me .chip{font-size:23px;padding:8px 18px}
+.cov-fleet{position:absolute;left:0;right:0;bottom:120px;display:flex;justify-content:center;gap:22px;opacity:.9}
+.cov-fleet img{width:68px;height:68px;object-fit:contain}
+.qr-u{word-break:normal;line-height:1.5}
