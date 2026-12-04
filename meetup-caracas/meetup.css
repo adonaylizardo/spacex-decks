@@ -472,3 +472,6 @@
 .portrait .shots2{grid-template-columns:1fr}
 /* t577u: #20 caption centered under the centered screenshot */
 .d2c .shot.wide figcaption{text-align:center}
+/* t581u: #15 longer JSON on phone: avoid awkward wraps, keep space under the title */
+.portrait .ev-c pre{font-size:24px;padding:20px 20px;line-height:1.4}
+.portrait .evo{margin-top:36px}

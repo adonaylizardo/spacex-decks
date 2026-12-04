@@ -302,21 +302,22 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
       <figure class="ev"><div class="ev-f"><img src="assets/r2/vol-figma.jpg" alt="Diseño en Figma de la tarjeta Flex con el selector Personaliza tu vuelo"></div><figcaption><b>Figma</b> · el diseño</figcaption></figure>
       <figure class="ev ev-c"><pre class="json"><code>{
   <i>"id"</i>: "<span class="redact" aria-hidden="true">xxxxxxx</span>.flex-personalize-picker",
-  <i>"kind"</i>: "component",
-  <i>"figma"</i>: { <i>"variants"</i>: {
-    <i>"loading"</i>: "1137:255250",
-    <i>"0/2"</i>: "1137:255986",
-    <i>"2/2"</i>: "1137:255618", … } },
-  <i>"copy"</i>: { <i>"header.title"</i>: {
-    <i>"es"</i>: "Personaliza tu vuelo" } },
-  <i>"gaps"</i>: [{ <i>"id"</i>: "GAP-04",
-    <i>"what"</i>: "Continuar guarda la
-     selección y vuelve a 2/2." }]
+  <i>"states"</i>: { <i>"2/2"</i>: { <i>"figmaNode"</i>: "1137:255618",
+    <i>"description"</i>: "Ambos tiers colapsados (completed)
+     mostrando solo la fila elegida; precio +
+     flex-success-card; editar + PRIMARY 'Continuar'." } },
+  <i>"copy"</i>: {
+    <i>"header.counter"</i>: { <i>"es"</i>: "({selectedCount}/2)" },
+    <i>"tier1.title"</i>: { <i>"es"</i>: "Equipaje o asiento" },
+    <i>"row.CRB1.label"</i>: { <i>"es"</i>: "1 maleta de mano" },
+    <i>"tier2.title"</i>: { <i>"es"</i>: "Beneficio de viaje" },
+    <i>"row.TRIB.label"</i>: { <i>"es"</i>: "Respaldo de Viaje" },
+    <i>"cta.continuar"</i>: { <i>"es"</i>: "Continuar" }, … }
 }</code></pre><figcaption><b>Contrato</b> · fragmento real</figcaption></figure>
       <figure class="ev on"><div class="ev-f"><img src="assets/r2/vol-corrida2.jpg" alt="La misma tarjeta, codeada por agentes"></div><figcaption><b>Pantalla codeada por agentes</b></figcaption></figure>
     </div>
   </div>
-  <aside class="notes">Selector «Personaliza tu vuelo» dentro de la tarjeta Flex. Figma, fragmento real del contrato (JSON abreviado), corrida 1 y corrida 2 en el emulador. En la corrida 2 quedan detalles: por ejemplo, el check sale negro en vez de verde. Datos de la corrida 2: 24 de 32 diferencias cerradas, 5 a medias, 2 abiertas, 1 ya no aplica.</aside>
+  <aside class="notes">Selector «Personaliza tu vuelo» dentro de la tarjeta Flex, en el estado 2/2 (ambos tiers completos). Figma, fragmento real del contrato v2 (estado 2/2 y los textos que se ven en pantalla, abreviado) y la pantalla codeada por agentes en el emulador (corrida 2). Si preguntan: la fila de beneficio elegida es distinta entre Figma y la app, ambas son selecciones válidas; y el contrato fija los textos desde CMS aunque Figma diga otra cosa. En la corrida 2 quedan detalles: por ejemplo, el check sale negro en vez de verde. Datos de la corrida 2: 24 de 32 diferencias cerradas, 5 a medias, 2 abiertas, 1 ya no aplica.</aside>
 </section>
 
 <!-- 4b AEROLÍNEA · TIEMPOS -->
