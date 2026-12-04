@@ -224,3 +224,27 @@
 .portrait .shot.wide{flex:none}
 .portrait .shot.wide .shot-f{flex:none;aspect-ratio:2096/880}
 .portrait .d2c .lead{font-size:38px}
+/* ===== Round 4 (Sentinel r2) ===== */
+/* A1: client marks in the card headers blurred */
+.x-h .case-logo{filter:blur(9px);opacity:.7}
+/* M2: never crop screenshot text */
+.shot-f img{object-fit:contain;object-position:center}
+.shot-f{align-items:center}
+/* M1: portrait connector = real vertical arrow, no distortion */
+.portrait .dg-e svg{display:none}
+.portrait .dg-e{height:110px;gap:18px}
+.portrait .dg-e::before{content:"↓";font-size:56px;line-height:1;color:#F4626B}
+.portrait .dg-e span{font-size:28px}
+/* Low: readable sizes on phones (≥~10–11px real at 390 wide) */
+.portrait .dg-keys code{font-size:30px}
+.portrait .dg-kl{font-size:28px}
+.portrait .dg-n p,.portrait .dg-back{font-size:32px}
+.portrait .evo{grid-template-columns:repeat(3,1fr);grid-template-rows:minmax(0,1fr) auto;gap:20px}
+.portrait .ev-c{order:4;grid-column:1/-1}
+.portrait .ev-c pre{font-size:28px;line-height:1.4;padding:22px 26px;white-space:pre-wrap}
+.portrait .ev figcaption{font-size:28px}
+.portrait .vol .fine{font-size:28px}
+.portrait .dos-st p,.portrait .dos-why p{font-size:32px}
+.portrait .dos-k{font-size:28px}
+.portrait .dos .lead{font-size:38px}
+.portrait .shot figcaption,.portrait .x figcaption{font-size:30px}
