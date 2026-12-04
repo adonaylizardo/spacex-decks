@@ -454,3 +454,14 @@
 .evo{grid-template-columns:360px 1fr 360px}.ev figcaption{white-space:nowrap}.portrait .ev figcaption{white-space:normal}
 /* t570u: 'con Grok [avatar] Bot' one uniform gray */
 .cover h1.ttl .l1,.cover h1.ttl .l1 span{color:var(--t2)!important;background:none!important;-webkit-text-fill-color:var(--t2)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important}
+/* t572u: cover — center the title group between the top logos and the fleet row, even rhythm */
+.mt-cover .body{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;height:100%;box-sizing:border-box;padding-top:84px;padding-bottom:220px}
+.mt-cover .cover-kicker{margin-top:auto}
+.mt-cover h1.ttl{margin-top:34px}
+.mt-cover h1.ttl .l1{margin-top:6px}
+.mt-cover .people{margin-top:40px}
+.mt-cover .lead{margin-top:26px;margin-bottom:auto}
+.portrait .mt-cover .body{justify-content:flex-start;padding-top:110px;padding-bottom:110px}
+.portrait .mt-cover h1.ttl{margin-top:40px}
+.portrait .mt-cover .people{margin-top:48px}
+.portrait .mt-cover .lead{margin-top:32px}
