@@ -465,3 +465,8 @@
 .portrait .mt-cover h1.ttl{margin-top:40px}
 .portrait .mt-cover .people{margin-top:48px}
 .portrait .mt-cover .lead{margin-top:32px}
+/* t576u: #19 equal heights with different aspects: column widths ∝ image aspect (2000/900 vs 1440/890) */
+.shots2{grid-template-columns:2222fr 1618fr}
+.shots2 .shot-f{aspect-ratio:auto}
+.shots2 .shot-f img{width:100%;height:auto;max-width:100%}
+.portrait .shots2{grid-template-columns:1fr}
