@@ -388,3 +388,11 @@
 .portrait .imp-t{margin-top:0;font-size:40px}
 .portrait .imp-d{font-size:30px}
 .imp-t{margin-top:18px}.imp-c{min-height:0}
+/* t564u: #14 neutral role pills, no arrows; #15 three items */
+.wf-h{color:var(--t2);background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.22)}
+.wf-h svg{stroke:var(--t2)}
+.wf-s:not(:last-child)::after{content:none;display:none}
+.evo{grid-template-columns:1fr 1.25fr 1fr}
+.portrait .evo{grid-template-columns:repeat(2,1fr)}
+.evo{grid-template-columns:310px 1fr 310px;gap:36px}
+.portrait .evo{grid-template-columns:repeat(2,1fr);align-items:end}
