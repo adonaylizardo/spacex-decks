@@ -369,3 +369,7 @@
 .wf-h svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--acc);stroke-width:1.7;stroke-linecap:round}
 .portrait .wf-h{font-size:27px;padding:8px 18px 8px 10px}
 .portrait .wf-h svg{width:32px;height:32px}
+/* t562u: #2 mentoring stat neutral like the other stats */
+.st-hl{outline:0;background:var(--card)}
+.st-hl .st-n{color:inherit}
+.st-badge{color:var(--t1);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)}
