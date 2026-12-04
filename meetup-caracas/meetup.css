@@ -475,3 +475,8 @@
 /* t581u: #15 longer JSON on phone: avoid awkward wraps, keep space under the title */
 .portrait .ev-c pre{font-size:24px;padding:20px 20px;line-height:1.4}
 .portrait .evo{margin-top:36px}
+/* t584u: #18 breathing room under title; neutral logo size class */
+.x-h .case-logo.sm{height:32px}
+.bal.xs{margin-top:48px!important}
+.xs .x-h{margin-bottom:6px}
+.portrait .bal.xs{margin-top:56px!important}
