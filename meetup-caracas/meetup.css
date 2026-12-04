@@ -452,3 +452,5 @@
 .portrait .im-b{font-size:28px}
 .portrait .im-foot{font-size:28px}
 .evo{grid-template-columns:360px 1fr 360px}.ev figcaption{white-space:nowrap}.portrait .ev figcaption{white-space:normal}
+/* t570u: 'con Grok [avatar] Bot' one uniform gray */
+.cover h1.ttl .l1,.cover h1.ttl .l1 span{color:var(--t2)!important;background:none!important;-webkit-text-fill-color:var(--t2)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important}
