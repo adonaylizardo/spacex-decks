@@ -265,3 +265,4 @@
 .st-badge{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:21px;letter-spacing:.06em;text-transform:uppercase;color:#141413;background:var(--acc);border-radius:999px;padding:7px 16px;line-height:1;white-space:nowrap}
 .st-badge::before{content:"★";font-size:18px}
 .portrait .st-badge{font-size:28px;padding:10px 20px}
+.vol-logo{filter:blur(8px)}
