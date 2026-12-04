@@ -396,3 +396,8 @@
 .portrait .evo{grid-template-columns:repeat(2,1fr)}
 .evo{grid-template-columns:310px 1fr 310px;gap:36px}
 .portrait .evo{grid-template-columns:repeat(2,1fr);align-items:end}
+/* t565u: #19 both screenshots same rendered height, captions on one baseline (frame ratio = widest image, 1440/830) */
+.shots2{align-items:start}
+.shots2 .shot{min-height:0}
+.shots2 .shot-f{flex:none;width:100%;aspect-ratio:1440/830;height:auto;align-items:stretch;justify-content:center}
+.shots2 .shot-f img{height:100%;width:auto;max-width:100%;max-height:none;object-fit:contain}
