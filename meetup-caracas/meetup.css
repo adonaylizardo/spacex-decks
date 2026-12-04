@@ -470,3 +470,5 @@
 .shots2 .shot-f{aspect-ratio:auto}
 .shots2 .shot-f img{width:100%;height:auto;max-width:100%}
 .portrait .shots2{grid-template-columns:1fr}
+/* t577u: #20 caption centered under the centered screenshot */
+.d2c .shot.wide figcaption{text-align:center}
