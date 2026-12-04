@@ -451,3 +451,4 @@
 .portrait .im-ring-n{font-size:90px}
 .portrait .im-b{font-size:28px}
 .portrait .im-foot{font-size:28px}
+.evo{grid-template-columns:360px 1fr 360px}.ev figcaption{white-space:nowrap}.portrait .ev figcaption{white-space:normal}
