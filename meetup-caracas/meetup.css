@@ -371,5 +371,20 @@
 .portrait .wf-h svg{width:32px;height:32px}
 /* t562u: #2 mentoring stat neutral like the other stats */
 .st-hl{outline:0;background:var(--card)}
-.st-hl .st-n{color:inherit}
+.st-hl .st-n{color:var(--t1)}
 .st-badge{color:var(--t1);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)}
+/* t563u: Mi impacto */
+.imp{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.imp-c{display:flex;flex-direction:column;gap:14px;padding:44px 44px 48px;min-height:360px}
+.imp-c.on{background:var(--acc-d);outline:1.5px solid rgba(255,208,133,.35)}
+.imp-n{font-size:150px;font-weight:500;letter-spacing:-.04em;line-height:1;color:var(--t1)}
+.imp-c.on .imp-n{color:var(--acc)}
+.imp-ph{color:var(--t3)}
+.imp-t{font-size:38px;color:var(--t1);line-height:1.2;margin-top:auto}
+.imp-d{font-size:24px;color:var(--t3);line-height:1.35}
+.portrait .imp{grid-template-columns:1fr;gap:22px}
+.portrait .imp-c{min-height:0;padding:36px 40px}
+.portrait .imp-n{font-size:130px}
+.portrait .imp-t{margin-top:0;font-size:40px}
+.portrait .imp-d{font-size:30px}
+.imp-t{margin-top:18px}.imp-c{min-height:0}
