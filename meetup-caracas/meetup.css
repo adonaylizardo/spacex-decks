@@ -343,3 +343,4 @@
 .portrait .mu-n,.portrait .mu-n.b{width:auto}
 .redact{filter:blur(6px);color:#ffb3b8;user-select:none}
 .portrait .shot.wide .shot-f{aspect-ratio:2200/1014}
+.shot.wide.mt{margin-top:40px}
