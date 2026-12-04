@@ -401,3 +401,53 @@
 .shots2 .shot{min-height:0}
 .shots2 .shot-f{flex:none;width:100%;aspect-ratio:1440/830;height:auto;align-items:stretch;justify-content:center}
 .shots2 .shot-f img{height:100%;width:auto;max-width:100%;max-height:none;object-fit:contain}
+/* t566u: #21 Mi impacto (redesign) */
+.im{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px}
+.im-c{display:flex;flex-direction:column;gap:12px;padding:38px 42px 40px;min-width:0}
+.im-c.on{background:var(--acc-d);outline:1.5px solid rgba(255,208,133,.35)}
+.im-n{font-size:128px;font-weight:500;letter-spacing:-.04em;line-height:.95;color:var(--t1);white-space:nowrap}
+.im-n small{font-size:34px;letter-spacing:0;color:var(--t3);font-weight:400;margin-right:6px}
+.im-n span{font-size:64px;color:var(--t3)}
+.im-x .im-n{color:var(--acc)}
+.im-t{font-size:34px;color:var(--t1);line-height:1.2}
+.im-s{font-size:23px;color:var(--t2);line-height:1.35}.im-s b{color:var(--t1);font-weight:500}
+.im-k{font-family:var(--mono);font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:var(--t3);margin-top:auto}
+.im-months{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin-top:10px}
+.im-m{height:40px;border-radius:8px;background:linear-gradient(180deg,#ffd085,#f3a65a)}
+.im-m.part{background:linear-gradient(90deg,#ffd085 var(--f),rgba(255,255,255,.08) var(--f))}
+.im-ring{position:relative;width:100%;aspect-ratio:1.45;margin:-6px 0 4px}
+.im-ring-o{position:absolute;left:50%;top:50%;height:100%;transform:translate(-50%,-50%);overflow:visible}
+.im-ring-o circle{fill:none;stroke:rgba(255,255,255,.16);stroke-width:.6;stroke-dasharray:1.6 1.6}
+.im-ring-n{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:96px;font-weight:500;letter-spacing:-.04em;color:var(--t1);line-height:1}
+.im-d{position:absolute;left:calc(50% + (var(--x) - 50%) / 1.45);top:var(--y);display:flex;align-items:center;gap:8px;transform:translate(-11px,-50%);font-size:19px;color:var(--t2);white-space:nowrap}
+.im-d i{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 22%,transparent);flex:none}
+.im-d b{font-weight:400}
+.im-d.l{flex-direction:row-reverse;transform:translate(calc(-100% + 11px),-50%)}
+.im-d.c{flex-direction:column-reverse;transform:translate(-50%,calc(-100% + 11px));gap:6px}
+.im-bars{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.im-b{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:14px;font-family:var(--mono);font-size:24px;color:var(--t3)}
+.im-b i{display:block;height:30px;width:var(--w);border-radius:8px;background:rgba(255,255,255,.18)}
+.im-b.on{color:var(--acc)}.im-b.on i{background:linear-gradient(90deg,#ffd085,#f3a65a)}
+.im-foot{display:flex;align-items:center;gap:16px;margin-top:26px;font-size:25px;color:var(--t2)}
+.im-foot img{width:48px;height:48px;object-fit:contain}.im-foot b{color:var(--t1);font-weight:500}
+.slide.on .im-c{animation:imIn .6s cubic-bezier(.2,.8,.2,1) var(--d) both}
+.slide.on .im-m{animation:imGrow .5s ease-out both}
+.slide.on .im-m:nth-child(n){animation-delay:calc(.3s + var(--i,0) * 1s)}
+.slide.on .im-b i{animation:imBar .9s cubic-bezier(.2,.8,.2,1) .45s both;transform-origin:left}
+.slide.on .im-d{animation:imFade .5s ease-out var(--d) both}
+@keyframes imIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes imGrow{from{opacity:0;transform:scaleY(.4)}to{opacity:1;transform:none}}
+@keyframes imBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes imFade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.slide.on .im-c,.slide.on .im-m,.slide.on .im-b i,.slide.on .im-d{animation:none!important}}
+.portrait .im{grid-template-columns:1fr;gap:20px}
+.portrait .im-c{padding:30px 34px 32px}
+.portrait .im-n{font-size:120px}
+.portrait .im-t{font-size:38px}
+.portrait .im-s{font-size:28px}
+.portrait .im-k{font-size:23px;margin-top:6px}
+.portrait .im-ring{aspect-ratio:1.9;margin:0}
+.portrait .im-d{left:calc(50% + (var(--x) - 50%) / 1.9);font-size:25px}
+.portrait .im-ring-n{font-size:90px}
+.portrait .im-b{font-size:28px}
+.portrait .im-foot{font-size:28px}
