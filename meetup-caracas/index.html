@@ -214,11 +214,8 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
     <p class="lead">Nació en <b>Cursor</b>, conectado a mis herramientas por MCP. <b>Ahora evoluciona con Grok Bot.</b></p>
     <div class="dos-flow mt-s">
       <div class="card dos-st"><span class="num">01</span><h3>Brief</h3><p>Brief, Jira y transcripción de Tella → PRD e investigación.</p></div>
-      <div class="dos-ar" aria-hidden="true">→</div>
       <div class="card dos-st"><span class="num">02</span><h3>Revisión</h3><p>Revisa Figma contra el PRD y deja comentarios en los frames.</p></div>
-      <div class="dos-ar" aria-hidden="true">→</div>
       <div class="card dos-st"><span class="num">03</span><h3>Prototipo</h3><p>Prototipo en código a partir de Figma y del contexto.</p></div>
-      <div class="dos-ar" aria-hidden="true">→</div>
       <div class="card dos-st"><span class="num">04</span><h3>Figma</h3><p>El prototipo vuelve a Figma por MCP.</p></div>
     </div>
     <div class="grid g2 bal dos-why">
@@ -250,7 +247,7 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
     <h2 class="mt-s">Lograr paridad visual</h2>
     <p class="lead">Un legacy enorme de Figma, <b>varios sistemas de diseño</b> y <b>2 tecnologías</b>: iOS y Android.</p>
     <div class="grid g3 mt bal vrules">
-      <div class="card"><span class="num">01</span><h3 class="mt-s">El contrato manda</h3><p>El contrato es la fuente de verdad entre diseño y código.</p></div>
+      <div class="card"><span class="num">01</span><h3 class="mt-s">Nueva fuente de verdad</h3><p>El contrato es la fuente de verdad entre diseño y código.</p></div>
       <div class="card"><span class="num">02</span><h3 class="mt-s">Todo corre en local</h3><p>Sin cloud agents: copia local del repo y emulador local.</p></div>
       <div class="card"><span class="num">03</span><h3 class="mt-s">Figma ↔ app</h3><p>Se compara diseño contra app y las diferencias quedan reportadas.</p></div>
     </div>
@@ -265,11 +262,11 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
     <h2 class="mt-s">El contrato es la fuente de verdad</h2>
     <div class="dg mt">
       <div class="dg-row">
-        <div class="dg-n"><div class="dg-ic">Figma</div><p>Pantallas, variantes y estados del diseño.</p></div>
+        <div class="dg-n"><div class="dg-ic"><img class="dg-lg" src="assets/tools/figma.svg" alt="">Figma</div><p>Pantallas, variantes y estados del diseño.</p></div>
         <div class="dg-e" aria-hidden="true"><svg viewBox="0 0 100 24" preserveAspectRatio="none"><path d="M2 12H92"/><path class="h" d="M84 4l10 8-10 8"/></svg><span>se audita</span></div>
-        <div class="dg-n on"><div class="dg-ic">Contrato</div><p>Reglas de negocio, estados, textos, tokens y gaps. <b>Lo sella el diseñador.</b></p></div>
+        <div class="dg-n on"><div class="dg-ic"><svg class="dg-lg json" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2.5H6.5A2 2 0 0 0 4.5 4.5v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M10 11.5c-1 0-1.4.5-1.4 1.3v.6c0 .6-.3.9-.9.9.6 0 .9.3.9.9v.6c0 .8.4 1.3 1.4 1.3M14 11.5c1 0 1.4.5 1.4 1.3v.6c0 .6.3.9.9.9-.6 0-.9.3-.9.9v.6c0 .8-.4 1.3-1.4 1.3"/></svg>Contrato</div><p>Reglas de negocio, estados, textos, tokens y gaps. <b>Lo sella el diseñador.</b></p></div>
         <div class="dg-e" aria-hidden="true"><svg viewBox="0 0 100 24" preserveAspectRatio="none"><path d="M2 12H92"/><path class="h" d="M84 4l10 8-10 8"/></svg><span>se construye</span></div>
-        <div class="dg-n"><div class="dg-ic">Código</div><p>La app se construye <b>solo</b> desde el contrato.</p></div>
+        <div class="dg-n"><div class="dg-ic"><img class="dg-lg" src="assets/tools/github.svg" alt="">Código</div><p>La app se construye <b>solo</b> desde el contrato.</p></div>
       </div>
       <div class="dg-back"><span>◆ Lo que no cuadra vuelve al contrato como gap, no se adivina en el código</span></div>
       <div class="dg-keys"><span class="dg-kl">Claves reales del contrato</span><code>figma</code><code>businessRules</code><code>states</code><code>copy</code><code>a11y</code><code>gaps</code></div>
@@ -284,16 +281,16 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
     <span class="eyebrow">Caso aerolínea · el flujo</span>
     <h2 class="mt-s">Quién hace qué</h2>
     <div class="wf mt">
-      <div class="wf-s"><span class="num">01</span><h3>Auditar Figma</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
-      <div class="wf-s"><span class="num">02</span><h3>Higiene</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
-      <div class="wf-s"><span class="num">03</span><h3>Crear contratos</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-o sub"><img src="assets/bots/architect.png" alt="">The Architect revisa el esquema</div></div>
-      <div class="wf-s"><span class="num">04</span><h3>Probar en emulador y refinar</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
-      <div class="wf-s"><span class="num">05</span><h3>QA visual</h3><div class="wf-o"><img src="assets/bots/sentinel.svg" alt="">Sentinel</div><div class="wf-o sub">Figma vs. emulador</div></div>
-      <div class="wf-s on"><span class="num">06</span><h3>Entregar el pack a devs</h3><div class="wf-o"><img class="wf-ph" src="assets/people/adonay.png" alt="">Yo sello y entrego</div><div class="wf-o sub">README, contratos, tokens y assets</div></div>
+      <div class="wf-s"><span class="num">01</span><h3>Auditar Figma</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>UI Designer</div></div>
+      <div class="wf-s"><span class="num">02</span><h3>Higiene</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>UI Designer</div></div>
+      <div class="wf-s"><span class="num">03</span><h3>Crear contratos</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-o sub"><img src="assets/bots/architect.png" alt="">The Architect revisa el esquema</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>Design Lead</div></div>
+      <div class="wf-s"><span class="num">04</span><h3>Probar en emulador y refinar</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>Developer</div></div>
+      <div class="wf-s"><span class="num">05</span><h3>QA visual</h3><div class="wf-o"><img src="assets/bots/sentinel.svg" alt="">Sentinel</div><div class="wf-o sub">Figma vs. emulador</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>Design Lead corrobora</div></div>
+      <div class="wf-s on"><span class="num">06</span><h3>Entregar el pack a devs</h3><div class="wf-o"><img class="wf-ph" src="assets/people/adonay.png" alt="">Yo sello y entrego</div><div class="wf-o sub">README, contratos, tokens y assets</div><div class="wf-h"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg>Developers reciben</div></div>
     </div>
     <div class="wf-loc"><span>◆ Copia local del repo</span><span>◆ Emulador local</span><span>◆ Ningún cloud agent tocó el código del cliente</span></div>
   </div>
-  <aside class="notes">Beast audita Figma contra código, hace la higiene y arma los contratos; The Architect revisa el esquema del pack. Beast prueba en el emulador y refina. Sentinel hace el QA visual Figma vs. emulador. Yo sello el contrato y entrego el pack a los devs. Todo en una copia local del repo y un emulador local.</aside>
+  <aside class="notes">Beast audita Figma contra código, hace la higiene y arma los contratos; The Architect revisa el esquema del pack. Beast prueba en el emulador y refina. Sentinel hace el QA visual Figma vs. emulador. Yo sello el contrato y entrego el pack a los devs. Todo en una copia local del repo y un emulador local. Roles humanos: el UI Designer acompaña la auditoría y la higiene; el Design Lead, los contratos y corrobora el QA visual; el Developer, la prueba en emulador; los developers reciben el pack.</aside>
 </section>
 
 <!-- 4a4 AEROLÍNEA · EJEMPLO -->
@@ -317,9 +314,8 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
      selección y vuelve a 2/2." }]
 }</code></pre><figcaption><b>Contrato</b> · fragmento real</figcaption></figure>
       <figure class="ev"><div class="ev-f"><img src="assets/r2/vol-corrida1.jpg" alt="Corrida 1: la misma tarjeta construida en la app"></div><figcaption><b>Corrida 1</b></figcaption></figure>
-      <figure class="ev on"><div class="ev-f"><img src="assets/r2/vol-corrida2.jpg" alt="Corrida 2: la misma tarjeta, más cerca del diseño"></div><figcaption><b>Corrida 2</b> · la más cercana</figcaption></figure>
+      <figure class="ev on"><div class="ev-f"><img src="assets/r2/vol-corrida2.jpg" alt="Corrida 2: la misma tarjeta, más cerca del diseño"></div><figcaption><b>Corrida 2</b></figcaption></figure>
     </div>
-    <p class="fine mt-s">De 32 diferencias con el diseño, la corrida 2 cerró 24 · 3 de 8 revisiones automáticas pasan (en la corrida 1, ninguna).</p>
   </div>
   <aside class="notes">Selector «Personaliza tu vuelo» dentro de la tarjeta Flex. Figma, fragmento real del contrato (JSON abreviado), corrida 1 y corrida 2 en el emulador. En la corrida 2 quedan detalles: por ejemplo, el check sale negro en vez de verde. Datos de la corrida 2: 24 de 32 diferencias cerradas, 5 a medias, 2 abiertas, 1 ya no aplica.</aside>
 </section>
@@ -377,10 +373,10 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
     <p class="lead">Prototipos HTML con las reglas reales de la épica. El cliente los revisa y decide sobre algo que ya funciona.</p>
     <div class="grid g2 mt shots2">
       <figure class="shot"><div class="shot-f"><img src="assets/r2/dcori-proto-481.jpg" alt="Prototipo HTML de Firmware Management con estados de planes"></div><figcaption><b>MDCORI-481</b> · Firmware Management, con roles y estados de los planes.</figcaption></figure>
-      <figure class="shot"><div class="shot-f"><img src="assets/r2/dcori-proto-478.jpg" alt="Prototipo HTML del paso Network del wizard"></div><figcaption><b>MDCORI-478</b> · paso Network del wizard. Opción aprobada por el cliente.</figcaption></figure>
+      <figure class="shot"><div class="shot-f"><img src="assets/r2/bain-nps-prism-instruments.jpg" alt="Prototipo en código de NPS Prism: pantalla Instruments"></div><figcaption><b>Bain NPS Prism</b> · pantalla Instruments, en código con el sistema de diseño de Bain.</figcaption></figure>
     </div>
   </div>
-  <aside class="notes">Prototipos HTML de Dollarcity DCORI: 481 (Update Plans & Approval, r10) y 478 (Alarm Server / Network, v6; opción C aprobada por el cliente el 3 nov 2026). Datos de ejemplo. Logo de cliente y nombres difuminados.</aside>
+  <aside class="notes">Prototipo HTML de Dollarcity DCORI 481 (Update Plans & Approval, r10) y prototipo en código de Bain NPS Prism (pantalla Instruments, hecho en MagicPath con el tema del sistema de diseño de Bain). Datos de ejemplo. Logo de cliente y nombres difuminados.</aside>
 </section>
 
 <!-- 5d DESIGN2CODE · FRONTEND DIRECTO -->

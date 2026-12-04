@@ -353,3 +353,19 @@
 .x{background:none;padding:0;border-radius:0}
 .shot-f{align-items:flex-end}
 .portrait .evo{grid-template-rows:auto auto;align-items:start}.portrait .ev-f{flex:none}.portrait .ev-f img{max-height:none}
+/* ===== t561u ===== */
+.dos-flow{grid-template-columns:repeat(4,1fr);gap:24px}
+.portrait .dos-flow{grid-template-columns:1fr;gap:16px}
+/* contract diagram: no background panel; real marks */
+.dg{background:none;border:0;padding:20px 0 0}
+.dg-ic{display:flex;align-items:center;gap:16px}
+.dg-lg{height:46px;width:auto;flex:none}
+.dg-lg.json{width:46px;fill:none;stroke:#F4626B;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.portrait .dg{padding:0}
+.portrait .dg-lg{height:56px}.portrait .dg-lg.json{width:56px}
+/* flow: human roles next to the bots */
+.wf{max-height:470px}
+.wf-h{display:flex;align-items:center;gap:10px;margin-top:2px;font-size:21px;color:var(--acc);background:var(--acc-d);border:1px solid rgba(255,208,133,.3);border-radius:999px;padding:6px 14px 6px 8px;align-self:flex-start;line-height:1.15}
+.wf-h svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--acc);stroke-width:1.7;stroke-linecap:round}
+.portrait .wf-h{font-size:27px;padding:8px 18px 8px 10px}
+.portrait .wf-h svg{width:32px;height:32px}
