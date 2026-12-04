@@ -266,3 +266,4 @@
 .st-badge::before{content:"★";font-size:18px}
 .portrait .st-badge{font-size:28px;padding:10px 20px}
 .vol-logo{filter:blur(8px)}
+.vol-logo,.x-h .case-logo{filter:blur(14px)}
