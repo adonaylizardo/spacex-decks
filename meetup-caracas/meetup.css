@@ -248,3 +248,14 @@
 .portrait .dos-k{font-size:28px}
 .portrait .dos .lead{font-size:38px}
 .portrait .shot figcaption,.portrait .x figcaption{font-size:30px}
+/* ===== Round 4: cover title ===== */
+.cover h1.ttl{margin-top:30px}
+.cover h1.ttl .t1{font-size:112px;color:var(--t1);letter-spacing:-.03em;line-height:1.05}
+.cover h1.ttl .l1{font-size:150px;margin-top:10px;gap:26px}
+.cover h1.ttl .l1 span:first-child{color:var(--t2)}
+.cover h1.ttl img{height:140px}
+.portrait .cover h1.ttl{white-space:normal}
+.portrait .cover h1.ttl .t1{font-size:116px;max-width:960px;text-align:center}
+.portrait .cover h1.ttl .l1{flex-direction:row;font-size:128px;gap:18px;margin-top:24px}
+.portrait .cover h1.ttl img{order:0;height:150px;margin:0}
+.portrait .cover h1.ttl .l1 img{display:block}
