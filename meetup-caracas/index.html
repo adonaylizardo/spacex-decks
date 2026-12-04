@@ -83,6 +83,41 @@
   <aside class="notes">Sharing: contenido y comunidad (UX Sidekick Chronicles, Academia Sinergia, mentorías). Income: oportunidades e ingresos.</aside>
 </section>
 
+<!-- 3c DESIGN OS · QUÉ ES -->
+<section class="slide dos" data-title="Mi Design OS">
+  <div class="body">
+    <span class="eyebrow">Mi Design OS</span>
+    <h2 class="mt-s">Un sistema de trabajo para diseñar con IA</h2>
+    <p class="lead">Nació en <b>Cursor</b>, conectado a mis herramientas por MCP. <b>Ahora evoluciona con Grok Bot.</b></p>
+    <div class="dos-flow mt-s">
+      <div class="card dos-st"><span class="num">01</span><h3>Brief</h3><p>Brief, Jira y transcripción de Tella → PRD e investigación.</p></div>
+      <div class="dos-ar" aria-hidden="true">→</div>
+      <div class="card dos-st"><span class="num">02</span><h3>Revisión</h3><p>Revisa Figma contra el PRD y deja comentarios en los frames.</p></div>
+      <div class="dos-ar" aria-hidden="true">→</div>
+      <div class="card dos-st"><span class="num">03</span><h3>Prototipo</h3><p>Prototipo en código a partir de Figma y del contexto.</p></div>
+      <div class="dos-ar" aria-hidden="true">→</div>
+      <div class="card dos-st"><span class="num">04</span><h3>Figma</h3><p>El prototipo vuelve a Figma por MCP.</p></div>
+    </div>
+    <div class="grid g2 bal dos-why">
+      <div class="card"><div class="dos-k">Cómo me ayudó</div><p>En una feature de NPS detectó pilares del PRD que faltaban en el diseño, <b>antes</b> de la reunión con el cliente.</p></div>
+      <div class="card"><div class="dos-k">Con Grok Bot</div><p><b>The Architect</b> corre hoy mi Design OS para el trabajo con clientes.</p><p class="dos-q">«La IA escribe la v1. El criterio escribe de la v2 a la v10.»</p></div>
+    </div>
+  </div>
+  <aside class="notes">Mi Design OS (artículo en UX Sidekick Chronicles, «Experiment #2: I built a design operating system»). Un hilo continuo: brief → revisión → prototipo → Figma. Es un experimento: funciona, pero todavía es rústico. Repo público: github.com/adonaylizardo/adonay-design-os.</aside>
+</section>
+
+<!-- 3d DESIGN OS · CAPTURAS -->
+<section class="slide dos" data-title="Mi Design OS · así se ve">
+  <div class="body">
+    <span class="eyebrow">Mi Design OS · así se ve</span>
+    <div class="grid g2 mt shots2">
+      <figure class="shot"><div class="shot-f"><img src="assets/r2/dos-overview.jpg" alt="Cursor con el resumen del Design OS: qué es y qué no es, y sus capacidades"></div><figcaption>Dentro de Cursor: qué es, qué no es y lo que sabe hacer.</figcaption></figure>
+      <figure class="shot"><div class="shot-f"><img src="assets/r2/dos-figma-comment.jpg" alt="Comentario en Figma escrito por el agente, con referencia a la transcripción y al PRD"></div><figcaption>Un comentario en Figma que dejó mi agente, no yo. Cita la transcripción y el PRD.</figcaption></figure>
+    </div>
+  </div>
+  <aside class="notes">Capturas del artículo de UX Sidekick Chronicles (uxsidekick.substack.com/p/experiment-2-i-built-a-design-operating). Izquierda: resumen del Design OS en Cursor. Derecha: comentario que el agente dejó en Figma.</aside>
+</section>
+
 <!-- 4a VOLARIS · RETO -->
 <section class="slide vol" data-title="Paridad visual · el reto">
   <div class="body">
@@ -95,7 +130,73 @@
       <div class="card"><span class="num">03</span><h3 class="mt-s">Figma ↔ app</h3><p>Se compara diseño contra app y las diferencias quedan reportadas.</p></div>
     </div>
   </div>
-  <aside class="notes">Volaris vía Applaudo. NDA: no mencionar features ni mostrar contratos. El contrato es la fuente de verdad. Nada de cloud agents sobre el código del cliente: todo corrió en una copia local del repo con emulador local.</aside>
+  <aside class="notes">Volaris vía Applaudo. El contrato es la fuente de verdad. Nada de cloud agents sobre el código del cliente: todo corrió en una copia local del repo con emulador local.</aside>
+</section>
+
+<!-- 4a2 VOLARIS · CONCEPTO -->
+<section class="slide vol" data-title="Paridad visual · el contrato manda">
+  <div class="body">
+    <span class="eyebrow">Caso Volaris · el método</span>
+    <h2 class="mt-s">El contrato es la fuente de verdad</h2>
+    <div class="dg mt">
+      <div class="dg-row">
+        <div class="dg-n"><div class="dg-ic">Figma</div><p>Pantallas, variantes y estados del diseño.</p></div>
+        <div class="dg-e" aria-hidden="true"><svg viewBox="0 0 100 24" preserveAspectRatio="none"><path d="M2 12H92"/><path class="h" d="M84 4l10 8-10 8"/></svg><span>se audita</span></div>
+        <div class="dg-n on"><div class="dg-ic">Contrato</div><p>Reglas de negocio, estados, textos, tokens y gaps. <b>Lo sella el diseñador.</b></p></div>
+        <div class="dg-e" aria-hidden="true"><svg viewBox="0 0 100 24" preserveAspectRatio="none"><path d="M2 12H92"/><path class="h" d="M84 4l10 8-10 8"/></svg><span>se construye</span></div>
+        <div class="dg-n"><div class="dg-ic">Código</div><p>La app se construye <b>solo</b> desde el contrato.</p></div>
+      </div>
+      <div class="dg-back"><span>◆ Lo que no cuadra vuelve al contrato como gap, no se adivina en el código</span></div>
+      <div class="dg-keys"><span class="dg-kl">Claves reales del contrato</span><code>figma</code><code>businessRules</code><code>states</code><code>copy</code><code>a11y</code><code>gaps</code></div>
+    </div>
+  </div>
+  <aside class="notes">Figma → Contrato → Código. El contrato es la fuente de verdad: el agente construye solo desde el contrato y, si falta algo, lo anota como gap y sigue. Las claves son las de los contratos JSON reales del piloto.</aside>
+</section>
+
+<!-- 4a3 VOLARIS · FLUJO -->
+<section class="slide vol" data-title="Paridad visual · el flujo">
+  <div class="body">
+    <span class="eyebrow">Caso Volaris · el flujo</span>
+    <h2 class="mt-s">Quién hace qué</h2>
+    <div class="wf mt">
+      <div class="wf-s"><span class="num">01</span><h3>Auditar Figma</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
+      <div class="wf-s"><span class="num">02</span><h3>Higiene</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
+      <div class="wf-s"><span class="num">03</span><h3>Crear contratos</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div><div class="wf-o sub"><img src="assets/bots/architect.png" alt="">The Architect revisa el esquema</div></div>
+      <div class="wf-s"><span class="num">04</span><h3>Probar en emulador y refinar</h3><div class="wf-o"><img src="assets/bots/beast.svg" alt="">Beast</div></div>
+      <div class="wf-s"><span class="num">05</span><h3>QA visual</h3><div class="wf-o"><img src="assets/bots/sentinel.svg" alt="">Sentinel</div><div class="wf-o sub">Figma vs. emulador</div></div>
+      <div class="wf-s on"><span class="num">06</span><h3>Entregar el pack a devs</h3><div class="wf-o"><img class="wf-ph" src="assets/people/adonay.png" alt="">Yo sello y entrego</div><div class="wf-o sub">README, contratos, tokens y assets</div></div>
+    </div>
+    <div class="wf-loc"><span>◆ Copia local del repo</span><span>◆ Emulador local</span><span>◆ Ningún cloud agent tocó el código del cliente</span></div>
+  </div>
+  <aside class="notes">Beast audita Figma contra código, hace la higiene y arma los contratos; The Architect revisa el esquema del pack. Beast prueba en el emulador y refina. Sentinel hace el QA visual Figma vs. emulador. Yo sello el contrato y entrego el pack a los devs. Todo en una copia local del repo y un emulador local.</aside>
+</section>
+
+<!-- 4a4 VOLARIS · EJEMPLO -->
+<section class="slide vol" data-title="Paridad visual · una pantalla">
+  <div class="body">
+    <span class="eyebrow">Caso Volaris · una pantalla</span>
+    <h2 class="mt-s">La tarjeta Flex, de Figma a la app</h2>
+    <div class="evo mt">
+      <figure class="ev"><div class="ev-f"><img src="assets/r2/vol-figma.jpg" alt="Diseño en Figma de la tarjeta Flex con el selector Personaliza tu vuelo"></div><figcaption><b>Figma</b> · el diseño</figcaption></figure>
+      <figure class="ev ev-c"><pre class="json"><code>{
+  <i>"id"</i>: "volaris.flex-personalize-picker",
+  <i>"kind"</i>: "component",
+  <i>"figma"</i>: { <i>"variants"</i>: {
+    <i>"loading"</i>: "1137:255250",
+    <i>"0/2"</i>: "1137:255986",
+    <i>"2/2"</i>: "1137:255618", … } },
+  <i>"copy"</i>: { <i>"header.title"</i>: {
+    <i>"es"</i>: "Personaliza tu vuelo" } },
+  <i>"gaps"</i>: [{ <i>"id"</i>: "GAP-04",
+    <i>"what"</i>: "Continuar guarda la
+     selección y vuelve a 2/2." }]
+}</code></pre><figcaption><b>Contrato</b> · fragmento real</figcaption></figure>
+      <figure class="ev"><div class="ev-f"><img src="assets/r2/vol-corrida1.jpg" alt="Corrida 1: la misma tarjeta construida en la app"></div><figcaption><b>Corrida 1</b></figcaption></figure>
+      <figure class="ev on"><div class="ev-f"><img src="assets/r2/vol-corrida2.jpg" alt="Corrida 2: la misma tarjeta, más cerca del diseño"></div><figcaption><b>Corrida 2</b> · la más cercana</figcaption></figure>
+    </div>
+    <p class="fine mt-s">De 32 diferencias con el diseño, la corrida 2 cerró 24 · 3 de 8 revisiones automáticas pasan (en la corrida 1, ninguna).</p>
+  </div>
+  <aside class="notes">Selector «Personaliza tu vuelo» dentro de la tarjeta Flex. Figma, fragmento real del contrato (JSON abreviado), corrida 1 y corrida 2 en el emulador. En la corrida 2 quedan detalles: por ejemplo, el check sale negro en vez de verde. Datos de la corrida 2: 24 de 32 diferencias cerradas, 5 a medias, 2 abiertas, 1 ya no aplica.</aside>
 </section>
 
 <!-- 4b VOLARIS · TIEMPOS -->
@@ -130,28 +231,42 @@
   <aside class="notes">Elyx, MagicPath, Paper, pen.dev y Cursor. Paper y MagicPath son herramientas independientes.</aside>
 </section>
 
-<!-- 5b DESIGN2CODE · CASOS -->
-<section class="slide d2c" data-title="Trabajo agéntico: Dollarcity y Bain">
+<!-- 5b DESIGN2CODE · SISTEMAS DE DISEÑO AGÉNTICOS -->
+<section class="slide d2c" data-title="Sistemas de diseño agénticos">
   <div class="body">
-    <h2>Trabajo agéntico con clientes</h2>
-    <div class="grid g2 mt bal cases">
-      <div class="card case">
-        <img class="case-logo" src="assets/clientes/dollarcity.png" alt="Dollarcity">
-        <h3>Sistema de diseño desde el código</h3>
-        <p>El <b>DCORI Design System</b> se construyó en Figma a partir del código.</p>
-        <p>Con pantallas de ejemplo hechas con ese sistema.</p>
-        <div class="chips"><span class="chip">Código → Figma</span></div>
-      </div>
-      <div class="card case">
-        <img class="case-logo bain" src="assets/clientes/bain.png" alt="Bain &amp; Company">
-        <h3>Un repo como fuente de verdad</h3>
-        <p>El <b>Bain DS</b> vive en MagicPath, alimentado desde un repo de GitHub.</p>
-        <p>Subproyectos: Bain Signal, PEG y Case Wrap.</p>
-        <div class="chips"><span class="chip">GitHub → MagicPath</span></div>
-      </div>
+    <span class="eyebrow">Design2code · 1 de 3</span>
+    <h2 class="mt-s">Sistemas de diseño agénticos</h2>
+    <div class="grid g2 mt bal xs">
+      <figure class="card x"><div class="x-h"><img class="case-logo" src="assets/clientes/dollarcity.png" alt="Dollarcity"><span class="chip">Código → Figma</span></div><div class="shot-f"><img src="assets/r2/dcori-figma-481.jpg" alt="Pantalla de ejemplo en Figma hecha con el DCORI Design System"></div><figcaption>El <b>DCORI Design System</b> se construyó en Figma a partir del código. Pantalla de ejemplo hecha con ese sistema.</figcaption></figure>
+      <figure class="card x"><div class="x-h"><img class="case-logo bain" src="assets/clientes/bain.png" alt="Bain &amp; Company"><span class="chip">GitHub → MagicPath</span></div><div class="shot-f"><img src="assets/r2/bain-magicpath-landing.jpg" alt="Landing construida con el Bain DS en MagicPath"></div><figcaption>El <b>Bain DS</b> vive en MagicPath, alimentado desde un repo de GitHub. Subproyectos: Bain Signal, PEG y Case Wrap.</figcaption></figure>
     </div>
   </div>
-  <aside class="notes">Dollarcity: DCORI · Design System (from code) en Figma, con pantallas de ejemplo. Bain & Company: el Bain DS en MagicPath tiene como fuente de verdad un repo de GitHub; los cambios se hacen en el repo y luego se suben a MagicPath. Subproyectos de Bain: Signal, PEG, Case Wrap (Case Wrap se diseñó en código con el DS de Bain; Figma solo al final).</aside>
+  <aside class="notes">Dollarcity: DCORI · Design System (from code) en Figma; captura tomada del archivo de Figma (pantalla MDCORI-481). Bain & Company: el Bain DS en MagicPath tiene como fuente de verdad un repo de GitHub; captura de una landing hecha con ese DS. Logos de cliente difuminados dentro de las capturas.</aside>
+</section>
+
+<!-- 5c DESIGN2CODE · PROTOTIPOS -->
+<section class="slide d2c" data-title="Prototipos en código">
+  <div class="body">
+    <span class="eyebrow">Design2code · 2 de 3</span>
+    <h2 class="mt-s">Prototipos en código</h2>
+    <p class="lead">Prototipos HTML con las reglas reales de la épica. El cliente los revisa y decide sobre algo que ya funciona.</p>
+    <div class="grid g2 mt shots2">
+      <figure class="shot"><div class="shot-f"><img src="assets/r2/dcori-proto-481.jpg" alt="Prototipo HTML de Firmware Management con estados de planes"></div><figcaption><b>MDCORI-481</b> · Firmware Management, con roles y estados de los planes.</figcaption></figure>
+      <figure class="shot"><div class="shot-f"><img src="assets/r2/dcori-proto-478.jpg" alt="Prototipo HTML del paso Network del wizard"></div><figcaption><b>MDCORI-478</b> · paso Network del wizard. Opción aprobada por el cliente.</figcaption></figure>
+    </div>
+  </div>
+  <aside class="notes">Prototipos HTML de Dollarcity DCORI: 481 (Update Plans & Approval, r10) y 478 (Alarm Server / Network, v6; opción C aprobada por el cliente el 3 nov 2026). Datos de ejemplo. Logo de cliente y nombres difuminados.</aside>
+</section>
+
+<!-- 5d DESIGN2CODE · FRONTEND DIRECTO -->
+<section class="slide d2c" data-title="Frontend directo">
+  <div class="body">
+    <span class="eyebrow">Design2code · 3 de 3</span>
+    <h2 class="mt-s">Frontend directo</h2>
+    <p class="lead">El mismo paso, del prototipo HTML a <b>React + antd</b>: el stack real del frontend de Dollarcity, para que el equipo copie los componentes casi tal cual.</p>
+    <figure class="shot wide mt"><div class="shot-f"><img src="assets/r2/dcori-react-vs-vanilla.jpg" alt="Comparación: prototipo HTML a la izquierda y versión en React con antd a la derecha"></div><figcaption>Izquierda: prototipo HTML. Derecha: React + antd 4, con los componentes reales (Modal, Steps, Form.List, Switch, Alert).</figcaption></figure>
+  </div>
+  <aside class="notes">MDCORI-473, paso 6 Network en modo edición. Se reconstruyó en React 18 + antd 4.24.16, la misma versión detectada en el ambiente DEV de DCORI, con un mapa de componentes para el equipo de frontend.</aside>
 </section>
 
 <section class="slide depth-s" data-title="La profundidad del cambio">
