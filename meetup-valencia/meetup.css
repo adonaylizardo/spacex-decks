@@ -577,3 +577,31 @@
 .portrait .gov .gw-sm{display:grid!important;align-items:center;margin-top:16px}
 .portrait .gw-sm .gw-txt{display:block}
 .portrait .gov .gw-sm h3{margin-top:10px}
+/* t596u: hub único — #24 sin AprendES, #25 siete hubs */
+.gov .gw-shots .shot-f img{height:270px}
+.hubs{grid-template-columns:repeat(8,1fr);max-height:660px;gap:20px}
+.hubs .wc{grid-column:span 2;display:flex;flex-direction:column;justify-content:flex-start;gap:0;padding:24px 26px}
+.hubs .wc:nth-child(5){grid-column:2/span 2}
+.wc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.wc-top>div{min-width:0}
+.hubs .wc-img{width:112px;flex:none}
+.hubs .wc h3{font-size:30px}
+.hubs .wc-n{font-size:52px;margin-top:14px}
+.hubs .wc.wc-w .wc-n{font-size:40px;line-height:1.3}
+.hubs .wc p{font-size:20px}
+.portrait .hubs{grid-template-columns:1fr}
+.portrait .hubs .wc,.portrait .hubs .wc:nth-child(5){grid-column:auto}
+.portrait .hubs .wc-img{width:150px}
+.portrait .hubs .wc p{font-size:26px}
+.hubs .wc{text-align:left;align-items:stretch}
+.hubs{grid-template-rows:auto auto;align-content:center}
+.portrait .hubs{grid-template-rows:none;grid-auto-rows:auto;max-height:none;flex:none}
+.portrait .hubs{grid-template-columns:1fr 1fr;gap:14px}
+.portrait .hubs .wc{padding:20px 22px}
+.portrait .hubs .wc-img{display:none}
+.portrait .hubs .wc h3{font-size:30px;margin-top:4px}
+.portrait .hubs .wc-n{font-size:48px;margin-top:10px}
+.portrait .hubs .wc.wc-w .wc-n{font-size:38px}
+.portrait .hubs .wc-t{font-size:24px}
+.portrait .hubs .wc p{font-size:22px}
+.portrait .hubs .wc-k{font-size:19px}
