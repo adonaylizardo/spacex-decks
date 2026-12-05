@@ -605,3 +605,19 @@
 .portrait .hubs .wc-t{font-size:24px}
 .portrait .hubs .wc p{font-size:22px}
 .portrait .hubs .wc-k{font-size:19px}
+/* t599u: #21 alignment — list matches the screenshot's top/bottom, equal cards, block centered */
+.gv{grid-template-columns:1.45fr 1fr;grid-template-rows:auto auto;grid-template-areas:"img list" "cap .";column-gap:36px;row-gap:16px;align-items:start;align-content:center}
+.gv-shot{display:contents}
+.gv-shot .shot-f{grid-area:img;align-self:start;height:auto;display:block}
+.gv-shot .shot-f img{display:block;width:100%;height:auto;max-height:none}
+.gv-shot figcaption{grid-area:cap}
+.gv-list{grid-area:list;align-self:stretch;display:grid;grid-template-rows:repeat(3,1fr);gap:20px;min-height:0}
+.gv-c{align-items:center;padding:20px 32px;min-height:0}
+.gv-c p{margin-top:4px}
+.portrait .gv{grid-template-columns:1fr;grid-template-areas:"img" "cap" "list";row-gap:14px}
+.portrait .gv-list{grid-template-rows:none;margin-top:10px}
+.gv-list{gap:16px}
+.gv-c{padding:12px 30px}
+.gv-c p{line-height:1.3}
+.gv{grid-template-columns:1.5fr 1fr}
+.portrait .gv-c{padding:20px 26px}
