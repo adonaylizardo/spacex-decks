@@ -6,6 +6,7 @@ Presentaciones de Adonay Lizardo como embajador oficial de SpaceX (SpaceXAI / Gr
 
 | Deck | Descripción | Enlace |
 |---|---|---|
+| GrokBot Meetup Valencia (`/meetup-valencia/`) | Meetup del 5 dic 2026 en Linko Cowork (Valencia). Parte de una copia del deck de Caracas; el deck de Caracas queda como versión entregada. | https://adonaylizardo.github.io/spacex-decks/meetup-valencia/ |
 | GrokBot Meetup Caracas (`/meetup-caracas/`) | Meetups del 4 dic 2026 (UCV, Caracas) y 5 dic 2026 (Valencia): trayectoria, flota de bots (Building, Sharing, Income), paridad visual en el caso Volaris, design2code (Dollarcity y Bain & Company), profundidad del cambio y mentalidad experimental. | https://adonaylizardo.github.io/spacex-decks/meetup-caracas/ |
 | Grok Bot para Abogados (`/abogados/`) | Taller #1, 28 nov 2026, Casa de Ley (Barquisimeto). Copia del deck original; el repo original sigue en https://github.com/adonaylizardo/grokbot-abogados (https://adonaylizardo.github.io/grokbot-abogados/). | https://adonaylizardo.github.io/spacex-decks/abogados/ |
 
