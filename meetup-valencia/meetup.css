@@ -621,3 +621,19 @@
 .gv-c p{line-height:1.3}
 .gv{grid-template-columns:1.5fr 1fr}
 .portrait .gv-c{padding:20px 26px}
+/* Sentinel B4: #24 card bottom padding + readable phone sizes */
+.hubs .wc{padding:22px 26px 28px;justify-content:center}
+.hubs .wc-n{margin-top:10px}
+.portrait .hubs{gap:12px}
+.portrait .hubs .wc{padding:18px 20px 22px}
+.portrait .hubs .wc-k{font-size:24px}
+.portrait .hubs .wc h3{font-size:32px}
+.portrait .hubs .wc-n{font-size:44px;margin-top:8px}
+.portrait .hubs .wc.wc-w .wc-n{font-size:36px}
+.portrait .hubs .wc-t{font-size:30px;margin-top:4px}
+.portrait .hubs .wc p{font-size:28px;margin-top:6px}
+.portrait .hubs .wc-k{font-size:30px;letter-spacing:.04em}
+.portrait .hubs .wc h3{font-size:34px}
+.portrait .hubs .wc-t{font-size:32px}
+.portrait .hubs .wc p{font-size:30px;line-height:1.25}
+.portrait .hubs .wc{padding:16px 18px 20px}
