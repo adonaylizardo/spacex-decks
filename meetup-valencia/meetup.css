@@ -525,3 +525,55 @@
 .portrait .gw-c{display:flex;flex-direction:column;align-items:stretch;height:auto}
 .portrait .gw-shots{grid-template-columns:1.778fr 1fr;gap:16px}
 .portrait .gw-shots figcaption{font-size:24px}
+/* t593u: más países (Valencia #25) */
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:22px;flex:1;min-height:0;max-height:640px}
+.wc{display:grid;grid-template-columns:1fr 168px;gap:20px;align-items:center;padding:26px 28px;min-height:0;min-width:0}
+.wc-txt{min-width:0}
+.wc-k{font-family:var(--mono);font-size:19px;letter-spacing:.08em;text-transform:uppercase;color:var(--t4)}
+.wc h3{font-size:28px;color:var(--t1);font-weight:500;letter-spacing:-.01em;margin-top:8px;line-height:1.15}
+.wc-n{font-size:56px;color:var(--t1);font-weight:500;letter-spacing:-.03em;line-height:1;margin-top:14px}
+.wc-t{font-size:22px;color:var(--t2);margin-top:6px}
+.wc p{font-size:20px;color:var(--t3);line-height:1.35;margin-top:8px}
+.wc-img{width:168px;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.portrait .wgrid{grid-template-columns:1fr;grid-template-rows:auto;max-height:none;flex:none;gap:16px}
+.portrait .wc{grid-template-columns:1fr 200px}
+.portrait .wc-img{width:200px}
+.portrait .wc-t{font-size:26px}.portrait .wc p{font-size:26px}.portrait .wc-k{font-size:22px}
+/* t595u: #24 second card (AprendES) as a slim strip under the featured America.gov card */
+.gov .lead{max-width:none}
+.gov .gw{grid-template-columns:1fr;gap:16px;align-content:start}
+.gov .gw-c{grid-template-columns:1fr 1.05fr;gap:32px;padding:24px 34px}
+.gov .gw-c h3{font-size:40px;margin-top:12px}
+.gov .gw-f{gap:10px;margin-top:14px}
+.gov .gw-f li{font-size:24px}
+.gov .gw-shots{gap:16px}
+.gov .gw-shots figcaption{font-size:21px}
+.gw-sm{grid-template-columns:150px 1fr!important;gap:26px!important;padding:14px 30px 14px 14px!important;align-items:center}
+.gw-thumb{width:150px;aspect-ratio:16/10;object-fit:cover;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.gw-sm .gw-txt{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center}
+.gw-sm .gw-h{grid-row:1/3}
+.gov .gw-sm h3{font-size:28px;margin-top:0;line-height:1.2}
+.gw-p{font-size:21px;color:var(--t3);line-height:1.3;margin-top:4px}
+.gov .gv-fine{margin-top:16px}
+.portrait .gov .gw-c{grid-template-columns:1fr}
+.portrait .gov .gw-f li{font-size:30px}
+.portrait .gw-sm{grid-template-columns:1fr!important;padding:22px!important}
+.portrait .gw-thumb{width:100%}
+.portrait .gw-sm .gw-txt{display:block}
+.portrait .gov .gw-sm h3{margin-top:12px}
+.portrait .gw-p{font-size:28px}
+.gov .gw{flex:none}
+.gov .gw-shots{grid-template-columns:auto auto;justify-content:end;align-items:start}
+.gov .gw-shots .shot-f img{height:230px;width:auto;max-width:none}
+.gov .gw-shots figcaption{max-width:420px}
+.gov .gw-demo figcaption{max-width:230px}
+.gov .gw-sm .gw-p{font-size:21px;color:var(--t3);line-height:1.3;margin-top:4px}
+.portrait .gov .gw-shots{grid-template-columns:1.778fr 1fr;justify-content:stretch}
+.portrait .gov .gw-shots .shot-f img{height:auto;width:100%}
+.portrait .gov .gw-shots figcaption{max-width:none}
+.portrait .gov .gw-sm .gw-p{font-size:28px}
+.portrait .gw-sm{grid-template-columns:180px 1fr!important;gap:20px!important;padding:16px 20px 16px 16px!important}
+.portrait .gw-thumb{width:180px}
+.portrait .gov .gw-sm{display:grid!important;align-items:center;margin-top:16px}
+.portrait .gw-sm .gw-txt{display:block}
+.portrait .gov .gw-sm h3{margin-top:10px}
