@@ -480,3 +480,48 @@
 .bal.xs{margin-top:48px!important}
 .xs .x-h{margin-bottom:6px}
 .portrait .bal.xs{margin-top:56px!important}
+/* t591u: ventanitas de gobierno (Valencia) */
+.gov .body{display:flex;flex-direction:column}
+.gv{display:grid;grid-template-columns:1.45fr 1fr;gap:36px;flex:1;min-height:0;align-items:center}
+.gv-shot{min-height:0;height:100%;justify-content:center}
+.gv-shot .shot-f{flex:none}
+.gv-list{display:flex;flex-direction:column;gap:20px}
+.gv-c{display:flex;gap:24px;align-items:baseline;padding:28px 36px}
+.gv-c h3{font-size:36px;color:var(--t1);font-weight:500;letter-spacing:-.01em}
+.gv-c p{font-size:27px;color:var(--t3);line-height:1.35;margin-top:6px}
+.gv-fine{margin-top:24px}
+.gvn{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:24px;flex:1;min-height:0;max-height:560px}
+.gvn-c{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:32px 40px}
+.gvn-h{grid-row:1/3}
+.gvn-n{font-size:84px;color:var(--t1);font-weight:500;letter-spacing:-.03em;line-height:1}
+.gvn-n small{font-size:44px;color:var(--t3)}
+.gvn-h .gvn-n{font-size:150px}.gvn-h .gvn-n small{font-size:70px}
+.gvn-t{font-size:30px;color:var(--t1);line-height:1.2}
+.gvn-h .gvn-t{font-size:38px}
+.gvn-d{font-size:25px;color:var(--t3)}
+.gw{display:grid;grid-template-columns:1fr;gap:24px;flex:1;min-height:0}
+.gw-c{display:grid;grid-template-columns:.8fr 1.6fr;gap:44px;align-items:center;padding:36px 44px;min-height:0}
+.gw-h{display:flex;align-items:center;gap:16px}
+.gw-d{font-family:var(--mono);font-size:22px;color:var(--t4);letter-spacing:.04em}
+.gw-c h3{font-size:46px;color:var(--t1);font-weight:500;letter-spacing:-.015em;margin-top:18px}
+.gw-f{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:22px}
+.gw-f li{font-size:27px;color:var(--t3);line-height:1.35;padding-left:26px;position:relative}
+.gw-f li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--t4)}
+.gw-f b{color:var(--t1);font-weight:500}
+.gw-shots{display:grid;grid-template-columns:1.778fr 1fr;gap:24px;align-items:start;min-height:0}
+.gw-shots .shot-f{flex:none}
+.gw-shots .shot-f img{width:100%;height:auto}
+.portrait .gv{grid-template-columns:1fr;flex:none;gap:24px}
+.portrait .gv-shot{height:auto}
+.portrait .gvn{grid-template-columns:1fr 1fr;grid-template-rows:auto;max-height:none;flex:none}
+.portrait .gvn-h{grid-row:auto;grid-column:1/3}
+.portrait .gw-c{grid-template-columns:1fr;gap:28px}
+.portrait .gw-shots{grid-template-columns:1fr}
+.portrait .gw-f li,.portrait .gv-c p,.portrait .gvn-d{font-size:30px}
+.gw-demo .shot-f{position:relative}
+.gw-tag{position:absolute;top:14px;left:14px;z-index:1;font-family:var(--mono);font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--t1);background:rgba(10,10,10,.78);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px}
+.portrait .gw-tag{font-size:26px}
+.portrait .gw{flex:none;display:block}
+.portrait .gw-c{display:flex;flex-direction:column;align-items:stretch;height:auto}
+.portrait .gw-shots{grid-template-columns:1.778fr 1fr;gap:16px}
+.portrait .gw-shots figcaption{font-size:24px}
