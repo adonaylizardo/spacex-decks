@@ -22,6 +22,33 @@
     var s=Math.min(vw/cw,vh/ch);
     root.style.setProperty('--cw',cw+'px');root.style.setProperty('--ch',ch+'px');root.style.setProperty('--s',s);
   }
+  // Video: big play overlay, tap-to-toggle on touch, nav zones never over the video
+  var navL=document.getElementById('nav-l'), navR=document.getElementById('nav-r');
+  [].forEach.call(document.querySelectorAll('.vbox'),function(box){
+    var v=box.querySelector('video'), btn=box.querySelector('.vplay');
+    function sync(){box.classList.toggle('paused',v.paused)}
+    ['play','pause','ended','playing'].forEach(function(ev){v.addEventListener(ev,sync)});sync();
+    if(btn)btn.addEventListener('click',function(e){e.stopPropagation();var p=v.play();if(p&&p.catch)p.catch(function(){})});
+    var t0=null;
+    v.addEventListener('touchstart',function(e){var t=e.touches[0];t0={x:t.clientX,y:t.clientY}},{passive:true});
+    v.addEventListener('touchend',function(e){
+      if(!t0)return;var t=e.changedTouches[0],r=v.getBoundingClientRect();
+      var moved=Math.abs(t.clientX-t0.x)>12||Math.abs(t.clientY-t0.y)>12;t0=null;
+      if(moved)return;
+      // leave the bottom control bar to the native controls
+      if(t.clientY>r.bottom-Math.max(48,r.height*.18))return;
+      e.preventDefault();e.stopPropagation();
+      if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause();
+    },{passive:false});
+  });
+  function placeNav(){
+    var v=slides[cur]&&slides[cur].querySelector('.vbox');
+    if(!v){navL.style.cssText='';navR.style.cssText='';return}
+    var r=v.getBoundingClientRect(), gap=8;
+    var wl=Math.max(0,r.left-gap), wr=Math.max(0,window.innerWidth-r.right-gap);
+    navL.style.cssText=wl<24?'display:none':'width:'+wl+'px';
+    navR.style.cssText=wr<24?'display:none':'width:'+wr+'px';
+  }
   function pauseAll(){[].forEach.call(document.querySelectorAll('video'),function(v){try{v.pause()}catch(e){}})}
   function go(i){
     var nx=Math.max(0,Math.min(N-1,i));
@@ -29,6 +56,7 @@
     cur=nx;
     slides.forEach(function(s,k){s.classList.toggle('on',k===cur)});
     root.classList.toggle('has-video',!!slides[cur].querySelector('video'));
+    placeNav();
     var h='#'+(cur+1); if(location.hash!==h)history.replaceState(null,'',h);
     var g=document.querySelectorAll('#grid a');[].forEach.call(g,function(a,k){a.classList.toggle('cur',k===cur)});
   }
@@ -59,7 +87,7 @@
   window.addEventListener('touchstart',function(e){if(e.target.closest&&e.target.closest('video')){tx=null;return}tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
   window.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
     if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))go(cur+(dx<0?1:-1));tx=null},{passive:true});
-  window.addEventListener('resize',fit);window.addEventListener('hashchange',fromHash);
+  window.addEventListener('resize',function(){fit();placeNav()});window.addEventListener('hashchange',fromHash);
   fit();fromHash();
   window.__deck={go:go,N:N,slides:slides};
 })();
