@@ -254,3 +254,9 @@ b,strong{color:var(--ink);font-weight:500}
 .portrait .qr-ph{margin-top:0;width:260px;height:260px}
 
 @media print{@page{size:1920px 1080px;margin:0}}
+/* r2: slide 2 breathing room above the footer */
+.s-com .lead{font-size:36px;margin-top:18px}
+.s-com .split.mt{margin-top:34px}
+.s-com .card{padding:26px 34px}
+.s-com .card .bot{width:54px;height:54px;margin-bottom:14px}
+.portrait .s-com .lead{font-size:38px}
