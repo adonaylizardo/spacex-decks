@@ -6,6 +6,7 @@ Presentaciones de Adonay Lizardo como embajador oficial de SpaceX (SpaceXAI / Gr
 
 | Deck | Descripción | Enlace |
 |---|---|---|
+| Grok Bot Build Night Barquisimeto (`/build-night-barquisimeto/`) | Intro de 12 min para la Build Night del 16 dic 2026 en Lianas Gardens (Barquisimeto): la comunidad SpaceXSI, qué es Grok Bot, saludo en video de Ben Lang (embebido, funciona offline), comunidad global, lo hecho en Venezuela y lo que viene. Fuentes de cada cifra en el FUENTES.md del pack. | https://adonaylizardo.github.io/spacex-decks/build-night-barquisimeto/ |
 | GrokBot Meetup Valencia (`/meetup-valencia/`) | Meetup del 5 dic 2026 en Linko Cowork (Valencia). Parte de una copia del deck de Caracas; el deck de Caracas queda como versión entregada. | https://adonaylizardo.github.io/spacex-decks/meetup-valencia/ |
 | GrokBot Meetup Caracas (`/meetup-caracas/`) | Meetups del 4 dic 2026 (UCV, Caracas) y 5 dic 2026 (Valencia): trayectoria, flota de bots (Building, Sharing, Income), paridad visual en el caso Volaris, design2code (Dollarcity y Bain & Company), profundidad del cambio y mentalidad experimental. | https://adonaylizardo.github.io/spacex-decks/meetup-caracas/ |
 | Grok Bot para Abogados (`/abogados/`) | Taller #1, 28 nov 2026, Casa de Ley (Barquisimeto). Copia del deck original; el repo original sigue en https://github.com/adonaylizardo/grokbot-abogados (https://adonaylizardo.github.io/grokbot-abogados/). | https://adonaylizardo.github.io/spacex-decks/abogados/ |
