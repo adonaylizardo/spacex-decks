@@ -121,7 +121,7 @@
 .t10-c .def{font-size:19px;color:var(--t3);line-height:1.3}
 .t10-c .ex{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:18px;color:var(--t2);line-height:1.25}
 .t10-c .ex b{color:var(--acc);font-weight:600}
-.t10-bar{margin-top:14px;display:flex;align-items:center;justify-content:space-between;background:#161616;border:1px solid var(--line2);border-radius:16px;padding:12px 24px;font-size:22px;color:var(--t2)}
+.t10-bar{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#161616;border:1px solid var(--line2);border-radius:16px;padding:12px 24px;font-size:22px;color:var(--t2)}
 .t10-bar b{color:var(--acc)}
 
 /* ===== SLIDE 27 · CYNEFIN ===== */
@@ -213,11 +213,18 @@
 .portrait .rad-grid{grid-template-columns:1fr}
 .portrait .t10-groups{grid-template-columns:1fr}
 .portrait .t10-grid{grid-template-columns:1fr 1fr}
+.portrait .t10-bar{gap:24px;padding:14px 22px}
+.portrait .t10-bar > span:last-child{flex:none;white-space:nowrap}
 .portrait .cyn-wrap{grid-template-columns:1fr;grid-template-rows:auto}
 .portrait .cyn-gate{position:static;transform:none;margin:0 auto;height:auto;padding:16px 32px}
 .portrait .cyn-conf{position:static;transform:none;margin:0 auto}
 .portrait .cyn-q.cp,.portrait .cyn-q.dim:nth-child(4){padding-left:36px}
-.portrait .f5-grid{grid-template-columns:1fr;gap:14px}
+.portrait .f5-grid{grid-template-columns:1fr 1fr;gap:18px;flex:none}
+.portrait .f5-col{padding:22px 20px}
+.portrait .f5-col.out{grid-column:1/-1}
+.portrait .f5-col.out .f5-body{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center}
+.portrait .f5-col.out .f5-res{font-size:25px;padding:10px 16px 10px 0;border-bottom:none;border-right:1px solid rgba(255,208,133,.2)}
+.portrait .f5-col.out .f5-res:last-child{border-right:none;padding-right:0}
 .portrait .hyb-grid{grid-template-columns:1fr;gap:20px}
 
 /* ===== PRINT / PDF (32 clean landscape pages) ===== */
