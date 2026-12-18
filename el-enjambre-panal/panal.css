@@ -26,8 +26,8 @@
 .ch-svg{width:100%;height:100%;max-height:640px;display:block}
 
 /* ===== SLIDE 7 · KEY STATEMENT (aligned with HTML deck sans system) ===== */
-.c-key .body{justify-content:center;align-items:flex-start;text-align:left}
-.c-glow{position:absolute;right:-140px;top:50%;transform:translateY(-50%);width:860px;height:860px;border-radius:50%;background:radial-gradient(circle,rgba(255,208,133,.14) 0%,rgba(248,113,113,.05) 45%,rgba(10,10,10,0) 70%);pointer-events:none;z-index:0}
+.c-key .body{justify-content:center;align-items:center;text-align:center}
+.c-glow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:860px;height:860px;border-radius:50%;background:radial-gradient(circle,rgba(255,208,133,.14) 0%,rgba(248,113,113,.05) 45%,rgba(10,10,10,0) 70%);pointer-events:none;z-index:0}
 .c-key .body > :not(.c-glow){position:relative;z-index:1}
 .c-key h2{font-family:var(--sans);font-size:112px;font-weight:500;line-height:1.04;letter-spacing:-.028em;max-width:1440px;color:var(--t1)}
 
@@ -105,13 +105,16 @@
 
 /* ===== SLIDE 21 · 10 TYPES OF INNOVATION (Doblin / Deloitte Digital faithful) ===== */
 .dob-stage{justify-content:flex-start;gap:0}
-.dob-tiles{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.dob-bar{display:grid;grid-template-columns:calc((100% - 72px) * .4 + 24px) calc((100% - 72px) * .2 + 8px) calc((100% - 72px) * .4 + 24px);gap:8px;margin-bottom:26px}
+.dob-group{display:flex;flex-direction:column-reverse}
+.dob-tiles{display:grid;gap:8px}
+.dob-group.cfg .dob-tiles,.dob-group.exp .dob-tiles{grid-template-columns:repeat(4,1fr)}
+.dob-group.off .dob-tiles{grid-template-columns:repeat(2,1fr)}
 .dob-tile{height:126px;padding:14px 12px;border-radius:6px;font-size:19px;font-weight:600;line-height:1.18;color:#fff;display:flex;align-items:flex-start;text-align:left;letter-spacing:-.01em}
 .dob-tile.cfg{background:#0097b2}
 .dob-tile.off{background:#ea7b28}
 .dob-tile.exp{background:#e14b2f}
-.dob-cats{display:grid;grid-template-columns:4fr 2fr 4fr;gap:8px;margin-top:10px;margin-bottom:26px}
-.dob-cat{text-align:center;font-size:21px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 0 10px;border-bottom:5px solid currentColor}
+.dob-cat{text-align:center;font-size:21px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:10px;padding:4px 0 10px;border-bottom:5px solid currentColor}
 .dob-cat.cfg{color:#22b8cf}
 .dob-cat.off{color:#f59f45}
 .dob-cat.exp{color:#f26b4e}
@@ -192,10 +195,10 @@
 .portrait .pwc-note{font-size:24px}
 .portrait .rad-grid{grid-template-columns:1fr}
 /* Doblin mobile */
-.portrait .dob-tiles{grid-template-columns:repeat(5,1fr);gap:8px}
-.portrait .dob-tile{height:84px;font-size:17px;padding:10px}
-.portrait .dob-cats{grid-template-columns:1fr 1fr 1fr;margin-bottom:18px}
-.portrait .dob-cat{font-size:18px}
+.portrait .dob-bar{display:flex;flex-direction:column;gap:14px;margin-bottom:20px}
+.portrait .dob-group{flex-direction:column;gap:8px}
+.portrait .dob-cat{text-align:left;font-size:18px;margin-top:0;padding:0 0 6px;border-bottom:3px solid currentColor}
+.portrait .dob-tile{height:76px;font-size:18px;padding:10px 12px}
 .portrait .dob-grid{grid-template-columns:1fr 1fr;column-gap:22px;row-gap:16px}
 .portrait .dob-item h3{font-size:19px}
 .portrait .dob-def{font-size:18px}
