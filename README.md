@@ -6,6 +6,7 @@ Presentaciones de Adonay Lizardo como embajador oficial de SpaceX (SpaceXAI / Gr
 
 | Deck | Descripción | Enlace |
 |---|---|---|
+| El Enjambre by Panal (`/el-enjambre-panal/`) | Sábado 19 dic 2026 en El Escondite La Iguana (Barquisimeto): *Mentalidad y equipos híbridos — Cómo operar e innovar en la era de los agentes de IA* (32 láminas). | https://adonaylizardo.github.io/spacex-decks/el-enjambre-panal/ |
 | GrokBot Meetup · Build Night Lianas (`/build-night-lianas/`) | Copia del deck de Valencia para el 16 dic 2026 en Lianas Gardens (Barquisimeto). Solo cambian la fecha y el lugar del evento; el resto del contenido es igual a `/meetup-valencia/`. | https://adonaylizardo.github.io/spacex-decks/build-night-lianas/ |
 | Grok Bot Build Night Barquisimeto (`/build-night-barquisimeto/`) | Intro de 12 min para la Build Night del 16 dic 2026 en Lianas Gardens (Barquisimeto): la comunidad SpaceXSI, qué es Grok Bot, saludo en video de Ben Lang (embebido, funciona offline), comunidad global, lo hecho en Venezuela y lo que viene. Fuentes de cada cifra en el FUENTES.md del pack. | https://adonaylizardo.github.io/spacex-decks/build-night-barquisimeto/ |
 | GrokBot Meetup Valencia (`/meetup-valencia/`) | Meetup del 5 dic 2026 en Linko Cowork (Valencia). Parte de una copia del deck de Caracas; el deck de Caracas queda como versión entregada. | https://adonaylizardo.github.io/spacex-decks/meetup-valencia/ |
