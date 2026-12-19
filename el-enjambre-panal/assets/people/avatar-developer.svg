@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#27221c"/>
+      <stop offset="100%" stop-color="#13110e"/>
+    </radialGradient>
+    <linearGradient id="hoodie3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8778"/>
+      <stop offset="100%" stop-color="#4e574c"/>
+    </linearGradient>
+    <clipPath id="c3"><circle cx="50" cy="50" r="50"/></clipPath>
+  </defs>
+  <g clip-path="url(#c3)">
+    <rect width="100" height="100" fill="url(#bg3)"/>
+    <!-- Hoodie shoulders -->
+    <path d="M17 100c3-18 14-27 33-27s30 9 33 27z" fill="url(#hoodie3)"/>
+    <path d="M39 74c3 5 19 5 22 0" fill="none" stroke="#ffd085" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+    <!-- Neck -->
+    <rect x="43.5" y="60" width="13" height="15" rx="6" fill="#c98f68"/>
+    <!-- Ears -->
+    <circle cx="33" cy="49" r="3.6" fill="#c98f68"/>
+    <circle cx="67" cy="49" r="3.6" fill="#c98f68"/>
+    <!-- Face -->
+    <rect x="33.5" y="29" width="33" height="39" rx="16" fill="#d9a17a"/>
+    <!-- Wavy hair -->
+    <path d="M31 45c-1-13 6-22 19-22 12 0 20 8 19 22-3-7-9-11-19-11-9 0-15 4-19 11z" fill="#1e1916"/>
+    <!-- Eyes -->
+    <circle cx="43" cy="48" r="1.9" fill="#1c1612"/>
+    <circle cx="57" cy="48" r="1.9" fill="#1c1612"/>
+    <!-- Smile -->
+    <path d="M45 57.5c2.5 2.4 7.5 2.4 10 0" fill="none" stroke="#7c4b30" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

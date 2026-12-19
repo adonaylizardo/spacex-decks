@@ -1431,65 +1431,159 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
 <!-- 29 PROCESO COLABORATIVO PERSONAS + BOTS -->
 <section class="slide ch-slide" data-title="Proceso colaborativo: personas y bots">
   <div class="body">
-    <span class="eyebrow">Del concepto a la práctica · Equipo híbrido real</span>
+    <div class="cf-head-row">
+      <span class="eyebrow">Del concepto a la práctica · Equipo híbrido real</span>
+      <div class="cf-legend" aria-label="Leyenda de roles">
+        <span class="cf-leg is-h"><i class="cf-leg-ring" aria-hidden="true"></i>Personas</span>
+        <span class="cf-leg is-b"><i class="cf-leg-ring" aria-hidden="true"></i>Bots</span>
+      </div>
+    </div>
     <h2>Cómo colaboran personas y bots en un flujo real</h2>
-    <p class="ch-sub">De diseño en Figma a código listo para producción: las personas lideran el criterio y los bots acompañan cada etapa.</p>
+    <p class="ch-sub">De diseño en Figma a código listo para producción: personas y bots trabajan en tándem en cada etapa.</p>
     <div class="ch-stage">
       <div class="col-flow">
+
         <div class="cf-step">
           <div class="cf-top"><span class="cf-num">01</span><span class="cf-arr" aria-hidden="true">→</span></div>
           <h3>Auditar Figma</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img src="assets/bots/beast.svg" alt="Beast"><div><b>Beast</b><span>Audita componentes y tokens vs. código</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-ui-designer.svg" alt="UI Designer"></span>
+              <div class="cf-meta">
+                <b>UI Designer</b>
+                <span>Define prioridades y valida hallazgos</span>
+              </div>
+            </div>
+            <div class="cf-join" aria-hidden="true"><span>+</span></div>
+            <div class="cf-actor is-b">
+              <span class="cf-av is-b"><img src="assets/bots/beast.svg" alt="Beast"></span>
+              <div class="cf-meta">
+                <b>Beast</b>
+                <span>Audita componentes y tokens vs. código</span>
+              </div>
+            </div>
           </div>
-          <div class="cf-human"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>UI Designer</span></div>
         </div>
 
         <div class="cf-step">
           <div class="cf-top"><span class="cf-num">02</span><span class="cf-arr" aria-hidden="true">→</span></div>
           <h3>Higiene del diseño</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img src="assets/bots/beast.svg" alt="Beast"><div><b>Beast</b><span>Limpia, nombra y organiza capas y variantes</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-ui-designer.svg" alt="UI Designer"></span>
+              <div class="cf-meta">
+                <b>UI Designer</b>
+                <span>Guía estructura y criterio visual</span>
+              </div>
+            </div>
+            <div class="cf-join" aria-hidden="true"><span>+</span></div>
+            <div class="cf-actor is-b">
+              <span class="cf-av is-b"><img src="assets/bots/beast.svg" alt="Beast"></span>
+              <div class="cf-meta">
+                <b>Beast</b>
+                <span>Limpia, nombra y organiza capas y variantes</span>
+              </div>
+            </div>
           </div>
-          <div class="cf-human"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>UI Designer</span></div>
         </div>
 
         <div class="cf-step">
           <div class="cf-top"><span class="cf-num">03</span><span class="cf-arr" aria-hidden="true">→</span></div>
           <h3>Crear contratos</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img src="assets/bots/beast.svg" alt="Beast"><div><b>Beast</b><span>Genera reglas, estados y copy</span></div></div>
-            <div class="cf-bot sub"><img src="assets/bots/architect.png" alt="The Architect"><div><b>The Architect</b><span>Revisa el esquema</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-design-lead.svg" alt="Design Lead"></span>
+              <div class="cf-meta">
+                <b>Design Lead</b>
+                <span>Aprueba reglas, bordes y criterios</span>
+              </div>
+            </div>
+            <div class="cf-join" aria-hidden="true"><span>+</span></div>
+            <div class="cf-bot-group">
+              <div class="cf-actor is-b">
+                <span class="cf-av is-b"><img src="assets/bots/beast.svg" alt="Beast"></span>
+                <div class="cf-meta">
+                  <b>Beast</b>
+                  <span>Genera reglas, estados y copy</span>
+                </div>
+              </div>
+              <div class="cf-actor is-b compact">
+                <span class="cf-av is-b sm"><img src="assets/bots/architect.png" alt="The Architect"></span>
+                <div class="cf-meta">
+                  <b>The Architect</b>
+                  <span>Revisa el esquema</span>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="cf-human"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>Design Lead</span></div>
         </div>
 
         <div class="cf-step">
           <div class="cf-top"><span class="cf-num">04</span><span class="cf-arr" aria-hidden="true">→</span></div>
           <h3>Probar y refinar</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img src="assets/bots/beast.svg" alt="Beast"><div><b>Beast</b><span>Itera y ajusta en emulador local</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-developer.svg" alt="Developer"></span>
+              <div class="cf-meta">
+                <b>Developer</b>
+                <span>Revisa arquitectura y ajusta flujos</span>
+              </div>
+            </div>
+            <div class="cf-join" aria-hidden="true"><span>+</span></div>
+            <div class="cf-actor is-b">
+              <span class="cf-av is-b"><img src="assets/bots/beast.svg" alt="Beast"></span>
+              <div class="cf-meta">
+                <b>Beast</b>
+                <span>Itera y ajusta en emulador local</span>
+              </div>
+            </div>
           </div>
-          <div class="cf-human"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>Developer</span></div>
         </div>
 
         <div class="cf-step">
           <div class="cf-top"><span class="cf-num">05</span><span class="cf-arr" aria-hidden="true">→</span></div>
           <h3>QA visual</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img src="assets/bots/sentinel.svg" alt="Sentinel"><div><b>Sentinel</b><span>Compara Figma vs. emulador como usuario real</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-qa-lead.svg" alt="QA / Design Lead"></span>
+              <div class="cf-meta">
+                <b>QA / Design Lead</b>
+                <span>Corrobora hallazgos y da luz verde</span>
+              </div>
+            </div>
+            <div class="cf-join" aria-hidden="true"><span>+</span></div>
+            <div class="cf-actor is-b">
+              <span class="cf-av is-b"><img src="assets/bots/sentinel.svg" alt="Sentinel"></span>
+              <div class="cf-meta">
+                <b>Sentinel</b>
+                <span>Compara Figma vs. emulador como usuario real</span>
+              </div>
+            </div>
           </div>
-          <div class="cf-human"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>Design Lead corrobora</span></div>
         </div>
 
         <div class="cf-step on">
           <div class="cf-top"><span class="cf-num">06</span></div>
           <h3>Sellar y entregar</h3>
-          <div class="cf-bots">
-            <div class="cf-bot"><img class="cf-ph" src="assets/people/adonay.png" alt="Adonay"><div><b>Sello humano</b><span>README, contratos, tokens y assets</span></div></div>
+          <div class="cf-actors">
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-design-lead.svg" alt="Design Lead"></span>
+              <div class="cf-meta">
+                <b>Design Lead</b>
+                <span>Sello final: README, contratos y tokens</span>
+              </div>
+            </div>
+            <div class="cf-join is-h" aria-hidden="true"><span>→</span></div>
+            <div class="cf-actor is-h">
+              <span class="cf-av is-h"><img src="assets/people/avatar-developers.svg" alt="Developers"></span>
+              <div class="cf-meta">
+                <b>Developers</b>
+                <span>Reciben el pack listo para producción</span>
+              </div>
+            </div>
           </div>
-          <div class="cf-human acc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.8 3.7-5.8 7.5-5.8s6.7 2 7.5 5.8"/></svg><span>Developers reciben</span></div>
         </div>
+
       </div>
 
       <div class="cf-foot">
@@ -1499,7 +1593,7 @@ Lee el texto de la izquierda: aunque no tengamos toda la información, podemos e
       </div>
     </div>
   </div>
-  <aside class="notes">Flujo colaborativo real entre personas y bots de diseño a código: Beast acompaña al UI Designer en la auditoría y la higiene de Figma, y junto a The Architect arma los contratos que valida el Design Lead. Luego Beast y el Developer prueban y refinan en emulador local, Sentinel ejecuta QA visual independiente (Figma vs. emulador) que corrobora el Design Lead, y finalmente el sello humano entrega el pack completo (README, contratos, tokens y assets) a los developers.</aside>
+  <aside class="notes">Flujo colaborativo real entre personas y bots de diseño a código: en cada etapa hay un par claro. El UI Designer trabaja junto a Beast en la auditoría y la higiene de Figma; el Design Lead valida los contratos creados con Beast y The Architect; el Developer prueba y refina en emulador local con Beast; QA y Design Lead corroboran el QA visual independiente de Sentinel; y finalmente Design Lead sella y entrega el pack completo (README, contratos, tokens y assets) a los Developers.</aside>
 </section>
 
 <!-- 30 LA PROFUNDIDAD DEL CAMBIO -->

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="bg1" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2c241b"/>
+      <stop offset="100%" stop-color="#15120e"/>
+    </radialGradient>
+    <linearGradient id="shirt1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3a862"/>
+      <stop offset="100%" stop-color="#b87338"/>
+    </linearGradient>
+    <clipPath id="c1"><circle cx="50" cy="50" r="50"/></clipPath>
+  </defs>
+  <g clip-path="url(#c1)">
+    <rect width="100" height="100" fill="url(#bg1)"/>
+    <!-- Back hair (bob) -->
+    <path d="M24 47c0-17 11-28 26-28s26 11 26 28c0 10-3 18-7 22H31c-4-4-7-12-7-22z" fill="#2c2019"/>
+    <!-- Shoulders / top -->
+    <path d="M18 100c3-18 14-26 32-26s29 8 32 26z" fill="url(#shirt1)"/>
+    <!-- Neck -->
+    <rect x="43.5" y="61" width="13" height="15" rx="6" fill="#e5b38a"/>
+    <path d="M43.5 67c3 2.5 10 2.5 13 0v3c-4 2.5-9 2.5-13 0z" fill="#ce966c" opacity=".5"/>
+    <!-- Face -->
+    <rect x="33" y="29" width="34" height="39" rx="17" fill="#efc19a"/>
+    <!-- Hair bangs -->
+    <path d="M31 44c1-12 9-19 20-19 10 0 18 6 19 18-4-5-10-8-18-8-8 0-15 3-21 9z" fill="#2c2019"/>
+    <!-- Round stylish glasses -->
+    <g fill="none" stroke="#ffd085" stroke-width="2.1">
+      <circle cx="42" cy="48.5" r="5.6"/>
+      <circle cx="58" cy="48.5" r="5.6"/>
+      <path d="M47.6 48.5h4.8"/>
+    </g>
+    <!-- Eyes -->
+    <circle cx="42" cy="48.5" r="1.7" fill="#1e1712"/>
+    <circle cx="58" cy="48.5" r="1.7" fill="#1e1712"/>
+    <!-- Warm smile -->
+    <path d="M45 57.5c2.2 2.4 7.8 2.4 10 0" fill="none" stroke="#8a5236" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

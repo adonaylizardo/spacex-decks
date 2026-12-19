@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2c211b"/>
+      <stop offset="100%" stop-color="#15110e"/>
+    </radialGradient>
+    <linearGradient id="top4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d48863"/>
+      <stop offset="100%" stop-color="#9e5638"/>
+    </linearGradient>
+    <clipPath id="c4"><circle cx="50" cy="50" r="50"/></clipPath>
+  </defs>
+  <g clip-path="url(#c4)">
+    <rect width="100" height="100" fill="url(#bg4)"/>
+    <!-- Top bun -->
+    <circle cx="50" cy="21" r="10" fill="#281d17"/>
+    <!-- Shoulders -->
+    <path d="M18 100c3-18 14-26 32-26s29 8 32 26z" fill="url(#top4)"/>
+    <!-- Neck -->
+    <rect x="43.5" y="61" width="13" height="15" rx="6" fill="#d9a17a"/>
+    <!-- Face -->
+    <rect x="33.5" y="29" width="33" height="39" rx="16.5" fill="#e6b28b"/>
+    <!-- Hair frame -->
+    <path d="M32 45c0-11 7-18 18-18s18 7 18 18c-4-6-10-9-18-9s-14 3-18 9z" fill="#281d17"/>
+    <!-- Sleek rectangular glasses -->
+    <g fill="none" stroke="#ffd085" stroke-width="2">
+      <rect x="36.2" y="44.2" width="11.4" height="8" rx="3"/>
+      <rect x="52.4" y="44.2" width="11.4" height="8" rx="3"/>
+      <path d="M47.6 48.2h4.8"/>
+    </g>
+    <!-- Eyes -->
+    <circle cx="42" cy="48.2" r="1.7" fill="#1e1712"/>
+    <circle cx="58" cy="48.2" r="1.7" fill="#1e1712"/>
+    <!-- Smile -->
+    <path d="M45.5 57.8c2 2.2 7 2.2 9 0" fill="none" stroke="#854e33" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
